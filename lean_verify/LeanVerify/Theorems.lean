@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms moravec_paradox_resolver_reentrancy_blocked
+#print axioms moravec_paradox_resolver_underpaid_rejected
+#print axioms moravec_paradox_resolver_zero_owner_rejected
+#print axioms moravec_paradox_resolver_mint_preserves_cap
+#print axioms moravec_paradox_resolver_mint_conserves_supply_diff
+end LeanVerify
